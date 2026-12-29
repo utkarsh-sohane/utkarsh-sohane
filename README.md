@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Location-India%20%C2%B7%20Remote%20friendly-70a5fd?style=flat-square" />
   <a href="https://www.linkedin.com/in/utkarsh-sohane-05326b21b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:utkarshsohane1551@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/utkarsh-sohane/utkarshsohaneresume/blob/main/utkarshsohane__CV..pdf"><img src="https://img.shields.io/badge/Resume-PDF-ff6c37?style=flat-square&logo=readthedocs&logoColor=white" /></a>
+  <a href="https://github.com/utkarsh-sohane/utkarsh-sohane/blob/main/assets/Utkarsh_Sohane_CV.pdf"><img src="https://img.shields.io/badge/Resume-PDF-ff6c37?style=flat-square&logo=readthedocs&logoColor=white" /></a>
 </p>
 
 ---
@@ -23,18 +23,13 @@
 public class Utkarsh {
     String role       = "Backend & AI Engineer";
     String education  = "B.Tech CSE @ VIT Bhopal (2025)";
-    String[] previously = {
-        "AI Test Engineer @ FirstEigen  — data quality on DataBuck (BigQuery, Teradata)",
-        "Software Developer @ Soochak Bharat — REST APIs, Docker, Cloud Run"
-    };
     String[] focus    = { "Backend systems", "LLM integrations", "Data quality" };
     String status     = "Open to full-time roles — available immediately 🚀";
 }
 ```
 
 - 🔭 **Building:** a desktop pet 🦎 — an axolotl that lives on your screen, runs pomodoros and bugs you when you get distracted
-- 🌱 **Open source:** GirlScript Summer of Code contributor, now contributing to [Khira](https://github.com/0xMidax/Khira)
-- ☁️ **AWS Certified Cloud Practitioner** · ⭐ 5-star Java on HackerRank · 🔥 150+ LeetCode problems
+- ☁️ **AWS Certified Cloud Practitioner**
 
 ---
 
@@ -52,30 +47,6 @@ public class Utkarsh {
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" />
   <img src="https://img.shields.io/badge/Teradata-F37440?style=flat-square&logo=teradata&logoColor=white" />
 </p>
-
----
-
-### 🚀 Featured projects
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🤖 Community Pulse</h4>
-      <p>GenAI platform that reads community reports, pulls out entities and locations with <b>Gemini</b>, and triages them as <i>Normal / Urgent / Emergency</i> using <b>BART-MNLI</b>. Validated structured-JSON output, with fallbacks.</p>
-      <p><code>Node.js</code> <code>MongoDB</code> <code>Gemini</code> <code>Hugging Face</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🎵 <a href="https://github.com/utkarsh-sohane/SoundSphere">SoundSphere</a></h4>
-      <p>Full-stack music platform with JWT auth, real-time chat over <b>Socket.IO</b> and Redux state management.</p>
-      <p><code>React</code> <code>Node.js</code> <code>MongoDB</code> <code>Socket.IO</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🏡 <a href="https://github.com/utkarsh-sohane/UrbanOasis">Urban Oasis</a></h4>
-      <p>Real-estate platform with personalised property search, dynamic listings, live buyer–seller messaging and market insights.</p>
-      <p><code>MERN</code> <code>Redux</code> <code>Socket.IO</code> <code>JWT</code></p>
-    </td>
-  </tr>
-</table>
 
 ---
 
